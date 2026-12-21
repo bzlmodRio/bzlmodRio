@@ -20,11 +20,8 @@ py_binary(
     deps = [
         "@bzlmodrio-allwpilib-gentool//:get_allwpilib_dependencies",
         "@bzlmodrio-choreolib-gentool//:get_choreolib_dependencies",
-        "@bzlmodrio-libssh-gentool//:get_libssh_dependencies",
-        "@bzlmodrio-ni-gentool//:get_ni_dependencies",
         "@bzlmodrio-opencv-gentool//:get_opencv_dependencies",
         "@bzlmodrio-pathplannerlib-gentool//:get_pathplannerlib_dependencies",
-        "@bzlmodrio-phoenix-gentool//:get_phoenix_dependencies",
         "@bzlmodrio-phoenix6-gentool//:get_phoenix6_dependencies",
         "@bzlmodrio-photonlib-gentool//:get_photonlib_dependencies",
         "@bzlmodrio-revlib-gentool//:get_revlib_dependencies",

@@ -5,13 +5,10 @@ module(
 bazel_dep(name = "rules_python", version = "1.7.0")
 bazel_dep(name = "bzlmodrio-gentool", version = "")
 bazel_dep(name = "bzlmodrio-opencv-gentool", version = "")
-bazel_dep(name = "bzlmodrio-ni-gentool", version = "")
 bazel_dep(name = "bzlmodrio-allwpilib-gentool", version = "")
-bazel_dep(name = "bzlmodrio-phoenix-gentool", version = "")
 bazel_dep(name = "bzlmodrio-phoenix6-gentool", version = "")
 bazel_dep(name = "bzlmodrio-revlib-gentool", version = "")
 bazel_dep(name = "bzlmodrio-studica-gentool", version = "")
-bazel_dep(name = "bzlmodrio-libssh-gentool", version = "")
 bazel_dep(name = "bzlmodrio-pathplannerlib-gentool", version = "")
 bazel_dep(name = "bzlmodrio-photonlib-gentool", version = "")
 bazel_dep(name = "bzlmodrio-choreolib-gentool", version = "")
@@ -37,18 +34,8 @@ local_path_override(
 )
 
 local_path_override(
-    module_name = "bzlmodrio-ni-gentool",
-    path = "../../wpilibsuite_gen/libraries/bzlmodRio-ni/generate",
-)
-
-local_path_override(
     module_name = "bzlmodrio-allwpilib-gentool",
     path = "../../libraries/bzlmodRio-allwpilib/generate",
-)
-
-local_path_override(
-    module_name = "bzlmodrio-phoenix-gentool",
-    path = "../../libraries/bzlmodRio-phoenix/generate",
 )
 
 local_path_override(
@@ -64,11 +51,6 @@ local_path_override(
 local_path_override(
     module_name = "bzlmodrio-studica-gentool",
     path = "../../libraries/bzlmodRio-studica/generate",
-)
-
-local_path_override(
-    module_name = "bzlmodrio-libssh-gentool",
-    path = "../../wpilibsuite_gen/libraries/bzlmodRio-libssh/generate",
 )
 
 local_path_override(

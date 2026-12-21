@@ -10,7 +10,6 @@ download_dependencies(
     # allwpilib_version = "local",
     # ni_version = "local",
     # opencv_version = "local",
-    # phoenix_version = "local",
     # revlib_version = "local",
     # rules_bazelrio_version = "local",
     # rules_toolchains_version = "local",

@@ -7,7 +7,6 @@ module(
 bazel_dep(name = "bzlmodrio-allwpilib", version = "2026.2.2")
 bazel_dep(name = "bzlmodrio-ni", version = "2026.1.0")
 bazel_dep(name = "bzlmodrio-opencv", version = "2025.4.10.0-3.bcr3")
-bazel_dep(name = "bzlmodrio-phoenix", version = "5.36.0")
 bazel_dep(name = "bzlmodrio-revlib", version = "2026.0.5")
 bazel_dep(name = "rules_bazelrio", version = "0.0.14")
 bazel_dep(name = "rules_bzlmodrio_toolchains", version = "2025-1.bcr6")

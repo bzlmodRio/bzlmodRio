@@ -4,11 +4,9 @@ from bazelrio_gentool.deps.dependency_container import (
 )
 from get_allwpilib_dependencies import get_allwpilib_dependencies
 from get_choreolib_dependencies import get_choreolib_dependencies
-from get_ni_dependencies import get_ni_dependencies
 from get_opencv_dependencies import get_opencv_dependencies
 from get_pathplannerlib_dependencies import get_pathplannerlib_dependencies
 from get_phoenix6_dependencies import get_phoenix6_dependencies
-from get_phoenix_dependencies import get_phoenix_dependencies
 from get_photonlib_dependencies import get_photonlib_dependencies
 from get_revlib_dependencies import get_revlib_dependencies
 from get_studica_dependencies import get_studica_dependencies
@@ -25,14 +23,6 @@ def create_mega_group():
     )
     group.add_module_dependency(opencv_dependency)
 
-    ni_dependency = ModuleDependency(
-        get_ni_dependencies(),
-        use_local_version=True,
-        local_rel_folder="../../libraries/bzlmodRio-ni",
-        remote_repo="bzlmodRio-ni",
-    )
-    group.add_module_dependency(ni_dependency)
-
     allwpilib_dependency = ModuleDependency(
         get_allwpilib_dependencies(),
         use_local_version=True,
@@ -40,14 +30,6 @@ def create_mega_group():
         remote_repo="bzlmodRio-allwpilib",
     )
     group.add_module_dependency(allwpilib_dependency)
-
-    phoenix_dependency = ModuleDependency(
-        get_phoenix_dependencies(),
-        use_local_version=True,
-        local_rel_folder="../../libraries/bzlmodRio-phoenix",
-        remote_repo="bzlmodRio-phoenix",
-    )
-    group.add_module_dependency(phoenix_dependency)
 
     phoenix6_dependency = ModuleDependency(
         get_phoenix6_dependencies(),
@@ -72,14 +54,6 @@ def create_mega_group():
         remote_repo="bzlmodRio-studica",
     )
     group.add_module_dependency(studica_dependency)
-
-    # libssh_dependency = ModuleDependency(
-    #     get_libssh_dependencies(),
-    #     use_local_version=True,
-    #     local_rel_folder="../../libraries/bzlmodRio-libssh",
-    #     remote_repo="bzlmodRio-libssh",
-    # )
-    # group.add_module_dependency(libssh_dependency)
 
     pathplannerlib_dependency = ModuleDependency(
         get_pathplannerlib_dependencies(),

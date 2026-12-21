@@ -12,6 +12,8 @@ def load_repos():
             "bzlmodrio-apriltaglib",
             "bzlmodrio-imgui",
             "bzlmodrio-libssh",
+            "bzlmodrio-ni",
+            "bzlmodrio-phoenix",
         ]:
             repos.append((repo, repo_info))
 

@@ -8,7 +8,6 @@ class Library:
 
 def get_libraries():
     return [
-        Library("bzlmodrio-phoenix", "cpp/ctre/phoenix", "//libraries/cpp/wpiapi-cpp"),
         Library(
             "bzlmodrio-studica", "cpp/kauailabs/studica", "//libraries/cpp/studica"
         ),
@@ -78,9 +77,6 @@ def get_libraries():
             "//libraries/cpp/halsim_ws_server",
         ),
         Library("bzlmodrio-opencv", "cpp/opencv", "//libraries/cpp/opencv"),
-        Library(
-            "bzlmodrio-phoenix", "java/ctre/phoenix", "//libraries/java/wpiapi-java"
-        ),
         Library(
             "bzlmodrio-studica", "java/kauailabs/studica", "//libraries/java/studica"
         ),

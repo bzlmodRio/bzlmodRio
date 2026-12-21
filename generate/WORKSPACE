@@ -25,18 +25,8 @@ local_repository(
 )
 
 local_repository(
-    name = "bzlmodrio-ni-gentool",
-    path = "../../wpilibsuite_gen/libraries/bzlmodRio-ni/generate",
-)
-
-local_repository(
     name = "bzlmodrio-allwpilib-gentool",
     path = "../../libraries/bzlmodRio-allwpilib/generate",
-)
-
-local_repository(
-    name = "bzlmodrio-phoenix-gentool",
-    path = "../../libraries/bzlmodRio-phoenix/generate",
 )
 
 local_repository(
@@ -52,11 +42,6 @@ local_repository(
 local_repository(
     name = "bzlmodrio-studica-gentool",
     path = "../../libraries/bzlmodRio-studica/generate",
-)
-
-local_repository(
-    name = "bzlmodrio-libssh-gentool",
-    path = "../../wpilibsuite_gen/libraries/bzlmodRio-libssh/generate",
 )
 
 local_repository(

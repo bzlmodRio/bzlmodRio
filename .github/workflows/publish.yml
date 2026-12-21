@@ -47,13 +47,6 @@ jobs:
         fetch-depth: 0
         path: libraries/bzlmodrio/../../libraries/bzlmodRio-allwpilib
         ref: main
-    # Checkout bzlmodrio-phoenix
-    - uses: actions/checkout@v4
-      with:
-        repository: 'bzlmodRio/bzlmodrio-phoenix.git'
-        fetch-depth: 0
-        path: libraries/bzlmodrio/../../libraries/bzlmodRio-phoenix
-        ref: main
     # Checkout bzlmodrio-phoenix6
     - uses: actions/checkout@v4
       with:

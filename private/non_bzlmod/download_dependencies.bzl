@@ -4,7 +4,6 @@ load("//private/non_bzlmod/smart_dependencies/bzlmodrio-choreolib:load_bzlmodrio
 load("//private/non_bzlmod/smart_dependencies/bzlmodrio-ni:load_bzlmodrio-ni.bzl", "load_bzlmodrio_ni")
 load("//private/non_bzlmod/smart_dependencies/bzlmodrio-opencv:load_bzlmodrio-opencv.bzl", "load_bzlmodrio_opencv")
 load("//private/non_bzlmod/smart_dependencies/bzlmodrio-pathplannerlib:load_bzlmodrio-pathplannerlib.bzl", "load_bzlmodrio_pathplannerlib")
-load("//private/non_bzlmod/smart_dependencies/bzlmodrio-phoenix:load_bzlmodrio-phoenix.bzl", "load_bzlmodrio_phoenix")
 load("//private/non_bzlmod/smart_dependencies/bzlmodrio-phoenix6:load_bzlmodrio-phoenix6.bzl", "load_bzlmodrio_phoenix6")
 load("//private/non_bzlmod/smart_dependencies/bzlmodrio-photonlib:load_bzlmodrio-photonlib.bzl", "load_bzlmodrio_photonlib")
 load("//private/non_bzlmod/smart_dependencies/bzlmodrio-revlib:load_bzlmodrio-revlib.bzl", "load_bzlmodrio_revlib")
@@ -23,7 +22,6 @@ def download_dependencies(
         allwpilib_version = "2026.2.2",
         ni_version = "2026.1.0",
         opencv_version = "2025.4.10.0-3.bcr3",
-        phoenix_version = "5.36.0",
         revlib_version = "2026.0.5",
         rules_bazelrio_version = "0.0.14",
         rules_toolchains_version = "2025-1.bcr5",
@@ -93,7 +91,6 @@ def download_dependencies(
     load_bzlmodrio_allwpilib(allwpilib_version, local_monorepo_base = local_monorepo_base)
     load_bzlmodrio_ni(ni_version, local_monorepo_base = local_monorepo_base)
     load_bzlmodrio_opencv(opencv_version, local_monorepo_base = local_monorepo_base)
-    load_bzlmodrio_phoenix(phoenix_version, local_monorepo_base = local_monorepo_base)
     load_bzlmodrio_revlib(revlib_version, local_monorepo_base = local_monorepo_base)
     load_rules_bazelrio(rules_bazelrio_version, local_monorepo_base = local_monorepo_base)
     load_rules_bzlmodrio_toolchains(rules_toolchains_version, local_monorepo_base = local_monorepo_base)
